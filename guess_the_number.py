@@ -16,6 +16,10 @@ while True:
         print("Please enter a whole number.")
         continue
 
+    if not 1 <= guess <= 100:
+        print("Please enter a number between 1 and 100.")
+        continue
+
     attempts += 1
 
     if guess < target_number:
@@ -23,5 +27,5 @@ while True:
     elif guess > target_number:
         print("Try a lower number")
     else:
-        print(f"Correct...!!! You guessed the number in {attempts} attempts.")
+        print(f"Correct! You guessed the number in {attempts} attempts.")
         break
